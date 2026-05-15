@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Environment — never commit real tokens
+.env
+
+# Build output
+dist/
+build/
+
+# Test coverage
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
